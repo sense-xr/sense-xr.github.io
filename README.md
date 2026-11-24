@@ -40,4 +40,4 @@ The original proposal documents are intentionally ignored by Git and are not par
 
 The public submission policies follow the organizer guide. The original logo archive and organizer guide remain local; only the selected conference logo in `assets/` is published.
 
-Confirmed workshop deadlines: paper submission November 23, 2026; author notification December 4, 2026; camera-ready December 15, 2026.
+Confirmed workshop deadlines: paper submission November 27, 2026 (extended); author notification December 4, 2026; camera-ready December 15, 2026.
