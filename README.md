@@ -27,12 +27,7 @@ git push origin main
 
 Deployment status is available in the repository's Actions tab and Settings → Pages.
 
-Submissions are open through https://easychair.org/conferences/?conf=ieeeaixvr2027; authors should select the SENSE-XR workshop track.
-
-## Content to finalize
-
-- Add the assigned workshop date, time, and room.
-- Add confirmed speakers and accepted papers once the conference schedule is finalized.
+The workshop runs January 27, 2027, from 1:30 to 4:30 PM Vancouver time. The program includes two keynotes and four paper presentations.
 
 The December 15 camera-ready deadline, January 25–27 conference dates, UBC Robson Square venue, and workshop listing were checked against the official AIxVR 2027 website on October 1, 2026. Other workshop content comes from the supplied proposal. Unconfirmed speakers and program committee invitations are not published.
 
